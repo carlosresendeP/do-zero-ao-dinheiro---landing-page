@@ -17,10 +17,15 @@ function App() {
     <div className="min-h-screen bg-brand-dark text-slate-100 font-sans">
       <nav className="fixed w-full z-50 bg-brand-dark/80 backdrop-blur border-b border-slate-800">
         <div className="container mx-auto px-4 h-16 flex items-center justify-between">
-          <div className="font-bold text-xl tracking-tighter text-white">
-            <span className="text-brand-green">&lt;</span>
-            DevRico
-            <span className="text-brand-green">/&gt;</span>
+          <div className="font-bold text-xl tracking-tighter text-white flex flex-col items-left">
+            <div>
+              <span className="text-brand-green">&lt;</span>
+              Do Zero ao Dinheiro
+              <span className="text-brand-green">&gt;</span>
+            </div>
+            <span className="text-sm text-gray-400 font-light leading-none">
+              dev.carlosresende
+            </span>
           </div>
           <a
             href="#pricing"

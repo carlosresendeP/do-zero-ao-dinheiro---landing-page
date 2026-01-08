@@ -17,7 +17,7 @@ export const Hero: React.FC = () => {
             <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-brand-green opacity-75"></span>
             <span className="relative inline-flex rounded-full h-2 w-2 bg-brand-green"></span>
           </span>
-          Atualizado para 2024: Era da IA
+          Atualizado para 2026: Era da IA
         </div>
 
         <h1 className="text-4xl md:text-6xl lg:text-7xl font-bold tracking-tight mb-6 leading-tight">
