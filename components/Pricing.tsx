@@ -78,7 +78,7 @@ export const Pricing: React.FC = () => {
 
               <button
                 onClick={() =>
-                  window.open("https://pay.kiwify.com.br/cPJpY3J", "_blank")
+                  window.open("https://pay.kiwify.com.br/Tejbeyj", "_blank")
                 }
                 className="group relative w-full py-4 bg-brand-dark text-white font-bold rounded-xl overflow-hidden transition-all duration-300 hover:-translate-y-1 active:translate-y-0"
               >
