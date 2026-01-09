@@ -35,7 +35,7 @@ export const Pricing: React.FC = () => {
                   <div className="w-6 h-6 rounded-full bg-brand-green/20 flex items-center justify-center">
                     <Check className="w-4 h-4 text-brand-green" />
                   </div>
-                  <span>Lista de Ferramentas de IA</span>
+                  <span>Prompts de IA</span>
                 </li>
                 <li className="flex items-center gap-3 text-slate-300">
                   <div className="w-6 h-6 rounded-full bg-brand-green/20 flex items-center justify-center">
@@ -110,3 +110,4 @@ export const Pricing: React.FC = () => {
     </section>
   );
 };
+ 

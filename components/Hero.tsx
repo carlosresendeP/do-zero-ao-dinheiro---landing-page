@@ -11,7 +11,7 @@ export const Hero: React.FC = () => {
         <div className="absolute bottom-20 right-10 w-96 h-96 bg-blue-500/10 rounded-full blur-[100px]" />
       </div>
 
-      <div className="container mx-auto px-4 relative z-10 text-center">
+      <div className="container mx-auto px-4 relative z-10 text-center flex flex-col items-center">
         <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-brand-green/10 border border-brand-green/20 text-brand-green text-sm font-medium mb-8 animate-fade-in-up">
           <span className="relative flex h-2 w-2">
             <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-brand-green opacity-75"></span>
@@ -19,6 +19,10 @@ export const Hero: React.FC = () => {
           </span>
           Atualizado para 2026: Era da IA
         </div>
+
+        <span className="text-brand-red text-lg font-medium mb-8 animate-fade-in-up text-center bg-brand-red/10 border border-brand-red/20 px-3 py-1 rounded-full">
+          E-book
+        </span>
 
         <h1 className="text-4xl md:text-6xl lg:text-7xl font-bold tracking-tight mb-6 leading-tight">
           <span className="block text-white">Do Zero ao Dinheiro</span>
